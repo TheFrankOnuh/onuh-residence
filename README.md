@@ -8,7 +8,7 @@ A concept design for a family home and ministry level in Winnipeg, with an inter
 
 **Online: https://thefrankonuh.github.io/onuh-residence/**
 
-It works on a computer, tablet or phone. The first load is about 22 MB. Every push to `main` that changes `app/dist` updates it.
+It works on a computer, tablet or phone. The first load is about 16 MB. Every push to `main` that changes `app/dist` updates it.
 
 Offline, double-click `app/dist/index.html`. It opens in Chrome, Edge, Firefox or Safari with no installation and no internet. To put it on a tablet or a website, copy the whole `app/dist` folder.
 
