@@ -4,7 +4,7 @@
 import time, bmesh, numpy as np
 from mathutils import Vector
 from collections import defaultdict
-T0 = time.time(); say = lambda *a: print('@@ GLB', *a, round(time.time() - T0), 's', flush=True); FAST = '--fast' in ARG; VERTS = '--verts' in ARG      # --verts: reuse the wall light maps already in app/build and redo only fittings and furniture
+T0 = time.time(); say = lambda *a: print('@@ GLB', *a, round(time.time() - T0), 's', flush=True); FAST = '--fast' in ARG; VERTS = '--verts' in ARG; ONLY = ARG[ARG.index('--levels') + 1] if '--levels' in ARG else ''      # --verts: reuse the wall light maps already in app/build and redo only fittings and furniture. --levels G: bake only those floors; then run tools/splice_uv.py old new G
 os.makedirs(ROOT + '/output/glb', exist_ok=True); os.makedirs(ROOT + '/app/build', exist_ok=True)
 def export(path, **k): bpy.ops.export_scene.gltf(filepath=path, export_format='GLB', export_extras=True, export_yup=True, export_image_format='JPEG', export_image_quality=78, export_animations=False, export_skins=False, export_morph=False, **k)
 if not (FAST or VERTS): export(ROOT + '/output/glb/onuh-residence.glb', export_vertex_color='NONE'); say('full export', round(os.path.getsize(ROOT + '/output/glb/onuh-residence.glb') / 1e6, 1), 'MB')
@@ -103,7 +103,9 @@ for ps, on in (('sky', False), ('lamp', True)):
     lamps(on)
     for o in ARCH:
         if VERTS: break
-        k, s = o['lv'], IM[o['lv']]; im = bpy.data.images.new(f'{ps}{k}', s, s, float_buffer=True, is_data=True); nodes = []
+        k, s = o['lv'], IM[o['lv']]
+        if ONLY and k not in ONLY.split(','): continue
+        im = bpy.data.images.new(f'{ps}{k}', s, s, float_buffer=True, is_data=True); nodes = []
         for m in {q.material for q in o.material_slots if q.material}: n = m.node_tree.nodes.new('ShaderNodeTexImage'); n.image = im; m.node_tree.nodes.active = n; nodes.append((m, n))
         bake(o, 'IMAGE_TEXTURES', 16 if FAST else 420 if k in 'BGU' else 200); px = np.empty(s * s * 4, np.float32); im.pixels.foreach_get(px); a = px.reshape(s, s, 4)[..., :3].mean(-1); np.save(f'{ROOT}/app/build/raw_{ps}_{k}.npy', a.astype(np.float16)); [m.node_tree.nodes.remove(n) for m, n in nodes]; bpy.data.images.remove(im); say(ps, k, 'mean', round(float(a.mean()), 3))
     bake(MV, 'VERTEX_COLORS', 32 if FAST else 500); a = np.empty(nv * 4, np.float32); MV.data.color_attributes['bk'].data.foreach_get('color', a); VR[ps] = a.reshape(-1, 4)[:, :3].mean(-1); say(ps, 'vertices')

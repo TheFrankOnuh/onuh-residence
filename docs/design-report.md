@@ -67,7 +67,7 @@ The east and west side yards are narrow. A two-storey neighbour would cut daylig
 
 - Kitchen, dining and living run along the full south side. The covered patio is placed at the dining room only, so its roof does not shade the living room.
 - Groceries move from garage to mudroom to pantry and kitchen without crossing the foyer.
-- The family reading room is entered beside the front door. It is for the whole family, and a visitor can use it without passing through the living areas.
+- The family reading room is entered beside the front door. It has a shared table for four, a window seat, an armchair and a low corner for a child. A visitor can use it without passing through the living areas.
 - The powder room and family archive separate the reading room from the living room.
 - The guest stair wing on the west is not connected to this floor.
 
@@ -349,7 +349,7 @@ Weeping tile, sump with battery backup, backwater valve, and a drain in every we
 
 **Services**
 
-EV charger circuit and solar conduit. Cat 6A to each room, both desks, stage, camera points and booth, with a central rack in the studio cabinet.
+EV charger circuit and solar conduit. Cat 6A to each room, the reading table, the studio desk, stage, camera points and booth, with a central rack in the studio cabinet.
 
 ## 10. Sound
 

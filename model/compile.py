@@ -155,7 +155,7 @@ ck('Windows and doors sit within their walls and nothing abuts them', not bad, '
 ck('Every door joins the spaces it claims', not (bad := [o['id'] for o in R.OPENINGS if 'links' in o and any(not l.startswith('EXT') and rooms[l]['P'].distance(sbox(*o['rect'])) > .16 for l in o['links'])]), ' '.join(bad))
 # furniture
 SOFT = {'rug', 'pendant_row', 'pendant_linear', 'cross', 'tv', 'mirror', 'art', 'camera_mount', 'fireplace', 'mech_panel', 'ev_charger', 'platform', 'media_low', 'acoustic_panel', 'diffuser', 'bass_trap', 'cloud', 'slat_panel', 'curtain'}
-PAIR = [({'dining_table', 'outdoor_table', 'desk', 'desk_exec', 'studio_desk', 'cafe_table', 'island'}, {'dining_chair', 'outdoor_chair', 'office_chair', 'stool'})]
+PAIR = [({'dining_table', 'reading_table', 'outdoor_table', 'desk', 'desk_exec', 'studio_desk', 'cafe_table', 'island'}, {'dining_chair', 'outdoor_chair', 'office_chair', 'stool'})]
 live = [f for f in R.FURN if not f.get('hide') and f['kind'] not in SOFT]
 bad = []
 for i, a in enumerate(live):

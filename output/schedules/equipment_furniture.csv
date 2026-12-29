@@ -36,15 +36,20 @@ P-W,G,shelves,,2300,340,2400
 P-N,G,shelves,,1450,300,2400
 PW-V,G,vanity,,900,460,850
 PW-T,G,wc,,380,700,800
-S-D,G,desk exec,,2200,850,740
-S-C,G,office chair,,620,620,1050
+S-T,G,reading table,,1800,950,740
+S-CW0,G,dining chair,,480,520,820
+S-CE0,G,dining chair,,480,520,820
+S-CW1,G,dining chair,,480,520,820
+S-CE1,G,dining chair,,480,520,820
 S-B1,G,bookcase,,2100,360,2750
-S-B2,G,bookcase,,1550,360,2750
 S-B3,G,bookcase,,1400,360,2750
+S-K,G,toy shelf,,1550,340,900
+S-KA,G,art,,1100,30,750
+S-KC,G,floor cushion,,700,700,340
+S-WS,G,window seat,,2100,500,450
 S-A,G,lounge chair,,780,850,950
-S-O,G,side table,,420,420,500
 S-L,G,floor lamp,,350,350,1600
-S-R,G,rug,,2200,1900,15
+S-R,G,rug,,2400,1900,15
 S-CR,G,credenza,,1800,420,600
 A-S,G,shelves,,2300,380,2400
 A-S2,G,file cabinets,,1300,500,1100

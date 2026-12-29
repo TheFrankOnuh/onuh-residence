@@ -101,6 +101,22 @@ def _(p, w, d, h, f):
     p.B(-w / 2, -d / 2, h - .035, w / 2, d / 2, h, 'walnut', .012)
     for s in (-1, 1): p.B(s * (w / 2 - .45) - .03, -.30, 0, s * (w / 2 - .45) + .03, .30, h - .035, 'walnut', .008); p.B(s * (w / 2 - .45) - .05, -.36, 0, s * (w / 2 - .45) + .05, .36, .05, 'walnut', .008)
     p.B(-w / 2 + .45, -.03, .25, w / 2 - .45, .03, .33, 'walnut', .006); return [('ceramic_vase_03', dict(dz=h, dx=.05)), ('wooden_bowl_01', dict(dz=h, dx=-.4))]
+@K('reading_table')
+def _(p, w, d, h, f):
+    p.B(-w / 2, -d / 2, h - .035, w / 2, d / 2, h, 'walnut', .012); legs(p, w, d, 0, h - .035, .028, 'walnut', .09, .65); [p.B(-w / 2 + .1, s * (d / 2 - .09) - .01, h - .095, w / 2 - .1, s * (d / 2 - .09) + .01, h - .035, 'walnut', .003) for s in (-1, 1)]
+    p.C(0, 0, h, h + .02, .09, 'brass', n=28); p.C(0, 0, h + .02, h + .34, .009, 'brass'); p.C(0, 0, h + .26, h + .46, .17, 'linen', .12, 32, cap=False); p.C(0, 0, h + .32, h + .39, .035, 'emis')
+    for i, (a, b, t, m) in enumerate(((.25, .18, .035, 'b2'), (.23, .17, .03, 'b1'), (.20, .15, .028, 'b4'))): p.B(.30 + i * .012, -.12, h + (0, .035, .065)[i], .30 + i * .012 + a, -.12 + b, h + (0, .035, .065)[i] + t, m, .003)
+    for x, y, s in ((-.42, -.27, 1), (.42, .28, -1)):                       # open books, one on each side
+        for k in (-1, 1): p.B(x + min(0, k * .15), y - .11, h, x + max(0, k * .15), y + .11, h + .014, 'paper', .004)
+        p.B(x - .16, y - .115, h, x + .16, y + .115, h + .004, 'b5' if s > 0 else 'b3', .001)
+@K('window_seat')
+def _(p, w, d, h, f):
+    b = d / 2; p.B(-w / 2, -b + .02, .06, w / 2, b, h - .09, 'walnut', .003); p.B(-w / 2 + .02, -b + .06, 0, w / 2 - .02, b, .06, 'black', 0); fronts(p, -w / 2 + .01, w / 2 - .01, .07, h - .11, -b, 3, 'walnut', 1, pull='top'); p.B(-w / 2, -b - .01, h - .09, w / 2, b, h - .065, 'walnut', .004)
+    p.Q(-w / 2 + .01, -b, h - .065, w / 2 - .01, b - .01, h + .015, 'sand', .035, .012)
+    for x, m, t in ((-w / 2 + .27, 'rust', .16), (-w / 2 + .62, 'cream', -.1), (w / 2 - .28, 'green', -.18)): p.Q(-.21, -.06, -.20, .21, .06, .20, m, .06, .05, Matrix.Translation((x, b - .13, h + .20)) @ Matrix.Rotation(math.radians(-14), 4, 'X') @ Matrix.Rotation(t, 4, 'Z'))
+@K('floor_cushion')
+def _(p, w, d, h, f):
+    r = w / 2; p.L([(0, 0), (r * .8, 0), (r * .96, h * .16), (r, h * .42), (r * .95, h * .7), (r * .78, h * .92), (r * .45, h), (0, h * .97)], 0, 0, 'toy', 40); p.B(-.13, -.10, h * .98, .13, .09, h * .98 + .02, 'blue', .003)
 @K('dining_chair')
 def _(p, w, d, h, f):
     m = 'cream' if f['level'] == 'G' else 'grey'; p.Q(-w / 2 + .01, -d / 2 + .02, .41, w / 2 - .01, d / 2 - .07, .48, m, .03, .012)

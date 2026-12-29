@@ -131,21 +131,21 @@
  "08-reading-room": {
   "title": "Family reading room",
   "c": [
-   12.35,
-   8.2,
-   2.15
+   10.75,
+   8.55,
+   1.95
   ],
   "t": [
-   10.9,
-   12.4,
-   1.75
+   11.95,
+   12.0,
+   1.2
   ],
   "when": [
    3,
    21,
    11
   ],
-  "mm": 19
+  "mm": 17
  },
  "09-primary-bedroom": {
   "title": "Frank & Glory's bedroom, morning",
@@ -446,21 +446,21 @@
  "25-reading-room-afternoon": {
   "title": "Family reading room, afternoon",
   "c": [
-   10.4,
-   12.6,
-   2.2
+   10.3,
+   12.55,
+   2.1
   ],
   "t": [
-   12.75,
-   8.8,
-   1.45
+   11.95,
+   9.1,
+   1.0
   ],
   "when": [
    6,
    21,
    15.5
   ],
-  "mm": 20
+  "mm": 18
  },
  "26-front-winter": {
   "title": "Front, winter",
