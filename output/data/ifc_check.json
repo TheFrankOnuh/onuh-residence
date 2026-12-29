@@ -1,0 +1,35 @@
+{
+ "schema": "IFC4",
+ "entities": {
+  "IfcBuildingElementProxy": 41,
+  "IfcColumn": 4,
+  "IfcCovering": 44,
+  "IfcDoor": 31,
+  "IfcPlate": 1,
+  "IfcRailing": 6,
+  "IfcRoof": 5,
+  "IfcShadingDevice": 24,
+  "IfcSlab": 10,
+  "IfcStairFlight": 5,
+  "IfcWall": 68,
+  "IfcWindow": 30,
+  "IfcSanitaryTerminal": 12,
+  "IfcOpeningElement": 62,
+  "IfcFurniture": 187,
+  "IfcBuilding": 1,
+  "IfcBuildingStorey": 4,
+  "IfcSite": 1,
+  "IfcSpace": 34
+ },
+ "schema_errors": 0,
+ "shapes_built": 468,
+ "empty_shapes": 0,
+ "missing_shapes": [],
+ "wall_volume_mismatches": [],
+ "room_area_by_storey": {
+  "Basement": 140.3,
+  "Ground floor": 142.4,
+  "Upper floor": 118.5
+ },
+ "size_mb": 0.85
+}

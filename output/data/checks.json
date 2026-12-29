@@ -1,0 +1,167 @@
+[
+ [
+  "PASS",
+  "Exactly four bedrooms above ground",
+  "Primary bedroom, Chiziterem's bedroom, Bedroom 3, Bedroom 4"
+ ],
+ [
+  "PASS",
+  "Exactly three full bathrooms (WC, basin, bath or shower)",
+  "Primary ensuite, Family bathroom, Guest bathroom"
+ ],
+ [
+  "PASS",
+  "Every room in the brief is modelled",
+  "28 required rooms"
+ ],
+ [
+  "PASS",
+  "No wall stands inside a room",
+  ""
+ ],
+ [
+  "PASS",
+  "Walls do not overlap one another",
+  ""
+ ],
+ [
+  "PASS",
+  "Rooms do not overlap",
+  ""
+ ],
+ [
+  "PASS",
+  "Basement: rooms, walls and voids account for all area",
+  "unassigned 0.00 m2 "
+ ],
+ [
+  "PASS",
+  "Ground floor: rooms, walls and voids account for all area",
+  "unassigned 0.00 m2 "
+ ],
+ [
+  "PASS",
+  "Upper floor: rooms, walls and voids account for all area",
+  "unassigned 0.00 m2 "
+ ],
+ [
+  "PASS",
+  "Windows and doors sit within their walls and nothing abuts them",
+  ""
+ ],
+ [
+  "PASS",
+  "Every door joins the spaces it claims",
+  ""
+ ],
+ [
+  "PASS",
+  "Furniture does not overlap",
+  ""
+ ],
+ [
+  "PASS",
+  "Furniture stands clear of walls",
+  ""
+ ],
+ [
+  "PASS",
+  "No furniture in door openings or door swings",
+  ""
+ ],
+ [
+  "PASS",
+  "Every room can be reached from the front door",
+  "set()"
+ ],
+ [
+  "PASS",
+  "Guests reach the ministry level from outside without entering family space",
+  "private stair door D-B07 locked"
+ ],
+ [
+  "PASS",
+  "Basement: a 580 mm clear walking route reaches every room",
+  ""
+ ],
+ [
+  "PASS",
+  "Ground floor: a 580 mm clear walking route reaches every room",
+  ""
+ ],
+ [
+  "PASS",
+  "Upper floor: a 580 mm clear walking route reaches every room",
+  ""
+ ],
+ [
+  "PASS",
+  "Stair risers 125-200 mm and goings 255-355 mm (NBC 9.8 private-stair range, to be confirmed)",
+  "ST-U1 10x179/280, ST-U2 9x179/280, ST-B1 10x182/280, ST-B2 7x182/280, ST-F1 14x179/280"
+ ],
+ [
+  "PASS",
+  "Stairs land on the intended floors",
+  "basement -2.50, grade 0.00, ground +0.60, upper +4.00"
+ ],
+ [
+  "PASS",
+  "Headroom over every flight at least 2.05 m",
+  "2.60 / 2.70 / 3.08 m"
+ ],
+ [
+  "PASS",
+  "Every bedroom has glazing of at least 10% of its floor area",
+  "Primary bedroom 54%, Chiziterem's bedroom 24%, Bedroom 3 38%, Bedroom 4 46%"
+ ],
+ [
+  "PASS",
+  "Living, dining, kitchen and study have at least 15%",
+  "open plan 49%, study 47%"
+ ],
+ [
+  "PASS",
+  "Fellowship hall and prayer room have daylight",
+  "hall 24%, prayer 41% of floor area"
+ ],
+ [
+  "NOTE",
+  "Occupied rooms without a window",
+  "Powder room, Sound lock, Vocal booth, Production studio, Guest bathroom"
+ ],
+ [
+  "PASS",
+  "Studio and hall separated by distance and at least two rated walls",
+  "control room 2.9 m, booth 3.3 m from hall; line of sight crosses B-01, B-07"
+ ],
+ [
+  "PASS",
+  "Fellowship seating 20-28",
+  "24 chairs shown"
+ ],
+ [
+  "PASS",
+  "Finished area within 4,200-4,600 sq ft",
+  "425.9 m2 = 4,584 sq ft"
+ ],
+ [
+  "NOTE",
+  "Setbacks meet the assumed values",
+  "front 6.10 m, rear 12.48 m, west 1.22 m (guest wing) , east 1.57 m; zoning table NOT verified"
+ ],
+ [
+  "PASS",
+  "Site coverage",
+  "36.8% including covered patio (assumed limit 45%, unverified)"
+ ],
+ [
+  "NOTE",
+  "Direct sun hours on 21 December (open site / with neighbours)",
+  "Primary bedroom 3.0/2.8 h; Bedroom 3 7.5/7.5 h; Chiziterem's 7.5/7.5 h; Bedroom 4 2.7/0.7 h"
+ ],
+ [
+  "PASS",
+  "Every room has a complete floor and ceiling",
+  ""
+ ]
+]

@@ -1,0 +1,35 @@
+﻿ID,Level,Room,Area m2,Area sq ft,Width m,Length m,Ceiling m,Floor,Glazing m2,Glazing/floor %,Est. avg daylight factor % (open site),"Same, with assumed neighbours"
+G-VEST,Ground floor,Vestibule,2.7,29,2.05,1.3,3.0,tile,0,0,,
+G-HALL,Ground floor,Foyer & stair hall,24.5,264,4.75,5.16,3.0,oak,0,0,,
+G-LDK,Ground floor,"Living, dining & kitchen",67.2,723,13.0,5.24,3.0,oak,32.7,49,5.8,3.9
+G-PASS,Ground floor,Family passage,3.9,42,1.65,2.36,3.0,tile,0,0,,
+G-PAN,Ground floor,Walk-in pantry,4.5,48,1.9,2.36,3.0,tile,0,0,,
+G-MUD,Ground floor,Mudroom,9.8,106,3.7,2.65,3.0,tile,0,0,,
+G-PWD,Ground floor,Powder room,3.5,38,1.6,2.21,3.0,tile,0,0,,
+G-ARCH,Ground floor,Study archive,5.5,59,2.5,2.21,3.0,oak,0,0,,
+G-COAT,Ground floor,Coats,0.9,10,0.6,1.55,3.0,oak,0,0,,
+G-OFF,Ground floor,Frank's study,19.9,214,4.25,5.0,3.0,oak,9.3,47,5.2,3.1
+G-GAR,Ground floor,Double garage,39.6,427,6.1,6.5,3.5,concrete,1.5,4,0.3,0.3
+U-GAL,Upper floor,Gallery,12.3,132,5.95,3.21,2.7,oak,0,0,,
+U-PRIM,Upper floor,Primary bedroom,27.5,296,5.5,5.0,2.7,oak,14.9,54,5.7,3.7
+U-DRESS,Upper floor,Dressing room,8.5,92,4.25,2.01,2.7,oak,0.9,11,0.7,0.1
+U-ENS,Upper floor,Primary ensuite,13.2,142,4.25,3.1,2.7,tile,3.3,25,1.9,0.7
+U-CHIZ,Upper floor,Chiziterem's bedroom,17.8,191,3.55,5.0,2.7,oak,4.3,24,2.2,2.2
+U-BED3,Upper floor,Bedroom 3,18.2,196,3.65,5.0,2.7,oak,6.9,38,3.4,2.6
+U-BED4,Upper floor,Bedroom 4,12.0,129,3.7,3.25,2.7,oak,5.5,46,3.6,2.7
+U-BATH,Upper floor,Family bathroom,4.7,50,2.5,1.86,2.7,tile,0.9,19,0.9,0.3
+U-LAUN,Upper floor,Laundry,4.4,47,2.3,1.9,2.7,tile,1.5,35,1.7,1.7
+B-GST,Basement,Fellowship entrance stair,8.8,95,1.4,6.3,2.7,tile,3.6,41,3.7,0.3
+B-LOB,Basement,Guest lobby & coats,7.2,78,3.7,1.95,2.7,tile,0,0,,
+B-COR,Basement,Lower passage,9.4,101,4.7,4.75,2.7,oak,0,0,,
+B-HALL,Basement,Fellowship hall,37.1,399,7.2,5.15,2.7,oak,8.8,24,2.5,1.7
+B-CHR,Basement,Chair store,1.8,19,1.0,1.8,2.7,oak,0,0,,
+B-PRAY,Basement,Prayer & counselling,15.4,166,4.4,3.5,2.7,carpet,6.3,41,3.0,2.3
+B-STO,Basement,Ministry equipment,5.7,62,4.4,1.3,2.7,tile,0,0,,
+B-LOCK,Basement,Sound lock,3.3,35,1.55,2.1,2.5,carpet,0,0,,
+B-BOOTH,Basement,Vocal booth,5.0,54,2.4,2.1,2.5,carpet,0,0,,
+B-CTRL,Basement,Production studio,19.8,213,4.15,4.8,2.5,oak,0,0,,
+B-MECH,Basement,Mechanical,5.9,64,2.0,2.95,2.7,concrete,0,0,,
+B-BATH,Basement,Guest bathroom,4.6,49,1.55,2.95,2.7,tile,0,0,,
+B-KIT,Basement,Kitchenette,7.8,84,2.1,3.7,2.7,tile,0,0,,
+B-STR,Basement,Private stair,8.5,92,2.3,3.7,2.7,oak,0,0,,

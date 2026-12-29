@@ -1,0 +1,197 @@
+﻿ID,Level,Type,Model,W mm,D mm,H mm
+K-S,G,kitchen run,,4200,650,920
+K-W,G,kitchen run,,3800,650,920
+K-T,G,tall units,,1900,650,2600
+K-I,G,island,,2400,1100,920
+K-ST0,G,stool,,420,450,950
+K-ST1,G,stool,,420,450,950
+K-ST2,G,stool,,420,450,950
+L-PK,G,pendant row,,2000,200,300
+D-T,G,dining table,,2400,1000,750
+D-CW0,G,dining chair,,480,520,820
+D-CE0,G,dining chair,,480,520,820
+D-CW1,G,dining chair,,480,520,820
+D-CE1,G,dining chair,,480,520,820
+D-CW2,G,dining chair,,480,520,820
+D-CE2,G,dining chair,,480,520,820
+D-CN,G,dining chair,,480,520,820
+D-CS,G,dining chair,,480,520,820
+L-DN,G,pendant linear,,1600,100,120
+V-S,G,sofa,,2600,950,780
+V-R,G,rug,,3600,2900,20
+V-T,G,coffee table,,1200,700,360
+V-A1,G,armchair,,800,820,800
+V-A2,G,armchair,,800,820,800
+V-F,G,fireplace,,1500,60,450
+V-TV,G,tv,,1450,40,820
+V-P,G,plant,,600,600,1400
+V-L,G,floor lamp,,400,400,1600
+V-SD,G,media low,,600,300,450
+F-C,G,console,,1050,320,800
+F-M,G,mirror,,800,30,1100
+F-R,G,rug,,1500,2200,15
+M-L,G,lockers,,2400,550,2300
+M-C,G,tall units,,2200,380,2400
+P-W,G,shelves,,2300,340,2400
+P-N,G,shelves,,1450,300,2400
+PW-V,G,vanity,,900,460,850
+PW-T,G,wc,,380,700,800
+S-D,G,desk exec,,2200,850,740
+S-C,G,office chair,,620,620,1050
+S-B1,G,bookcase,,2100,360,2750
+S-B2,G,bookcase,,1550,360,2750
+S-B3,G,bookcase,,1400,360,2750
+S-A,G,lounge chair,,780,850,950
+S-O,G,side table,,420,420,500
+S-L,G,floor lamp,,350,350,1600
+S-R,G,rug,,2200,1900,15
+S-CR,G,credenza,,1800,420,600
+A-S,G,shelves,,2300,380,2400
+A-S2,G,file cabinets,,1300,500,1100
+GA-S,G,shelves,,3200,450,2000
+GA-E,G,ev charger,,300,120,500
+GA-ST,G,garage steps,,1200,1100,500
+PB-B,U,bed,,1930,2150,1100
+PB-N1,U,nightstand,,500,420,500
+PB-N2,U,nightstand,,500,420,500
+PB-R,U,rug,,2400,3100,20
+PB-BN,U,bench,,1300,420,450
+PB-A1,U,armchair,,780,800,800
+PB-A2,U,armchair,,780,800,800
+PB-ST,U,side table,,450,450,500
+PB-D,U,dresser,,1700,460,800
+PB-M,U,mirror,,1200,30,900
+PB-P,U,plant,,550,550,1300
+DR-0,U,wardrobe open,,1950,580,2400
+DR-1,U,wardrobe open,,1120,580,2400
+DR-2,U,wardrobe open,,1120,580,2400
+DR-3,U,wardrobe open,,1300,580,2400
+DR-4,U,wardrobe open,,1300,580,2400
+EN-V,U,vanity2,,1600,520,850
+EN-S,U,shower,,1600,1300,2200
+EN-B,U,bath free,,800,1700,580
+EN-T,U,wc,,380,700,800
+EN-L,U,linen,,550,350,2200
+CH-B,U,bed,,1200,2050,950
+CH-N,U,nightstand,,420,380,480
+CH-W,U,wardrobe,,2200,600,2450
+CH-D,U,desk,,1300,580,720
+CH-DC,U,dining chair,,450,480,800
+CH-T,U,toy shelf,,1400,340,900
+CH-R,U,rug,,1600,2000,20
+B3-B,U,bed,,1530,2150,1050
+B3-N1,U,nightstand,,480,420,500
+B3-N2,U,nightstand,,480,420,500
+B3-W,U,wardrobe,,2400,600,2450
+B3-A,U,armchair,,740,760,800
+B3-R,U,rug,,2200,2600,20
+B4-B,U,bed,,1530,2150,1050
+B4-N1,U,nightstand,,440,400,500
+B4-W,U,wardrobe,,1950,600,2450
+B4-D,U,desk,,1100,500,740
+FB-T,U,bath built,,1800,750,560
+FB-V,U,vanity,,950,480,850
+FB-W,U,wc,,380,700,800
+LA-C,U,laundry run,,2250,640,920
+LA-T,U,tall units,,1050,550,2400
+GL-B,U,bench,,1400,360,450
+GL-A,U,art,,1200,30,800
+H-P,B,platform,,3300,1400,180
+H-X,B,cross,,780,60,1250
+H-L,B,lectern,,550,420,1120
+H-K,B,keyboard,worship keyboard,1300,360,950
+H-DN,B,tv,,1100,40,650
+H-C01,B,stack chair,,500,540,820
+H-C02,B,stack chair,,500,540,820
+H-C03,B,stack chair,,500,540,820
+H-C04,B,stack chair,,500,540,820
+H-C05,B,stack chair,,500,540,820
+H-C06,B,stack chair,,500,540,820
+H-C07,B,stack chair,,500,540,820
+H-C08,B,stack chair,,500,540,820
+H-C09,B,stack chair,,500,540,820
+H-C10,B,stack chair,,500,540,820
+H-C11,B,stack chair,,500,540,820
+H-C12,B,stack chair,,500,540,820
+H-C13,B,stack chair,,500,540,820
+H-C14,B,stack chair,,500,540,820
+H-C15,B,stack chair,,500,540,820
+H-C16,B,stack chair,,500,540,820
+H-C17,B,stack chair,,500,540,820
+H-C18,B,stack chair,,500,540,820
+H-C19,B,stack chair,,500,540,820
+H-C20,B,stack chair,,500,540,820
+H-C21,B,stack chair,,500,540,820
+H-C22,B,stack chair,,500,540,820
+H-C23,B,stack chair,,500,540,820
+H-C24,B,stack chair,,500,540,820
+H-CAM,B,camera mount,,200,300,300
+LB-C,B,coat wall,,1700,400,2100
+CS-R,B,chair stack,,900,550,1300
+PR-S,B,sofa,,1900,850,780
+PR-A1,B,armchair,,780,800,800
+PR-A2,B,armchair,,780,800,800
+PR-T,B,coffee table,,750,750,360
+PR-R,B,rug,,2900,2200,20
+PR-B,B,bookcase low,,1000,320,1100
+PR-L,B,floor lamp,,350,350,1600
+PR-X,B,cross,,300,30,480
+ST-R,B,shelves,,3200,400,2200
+BO-M,B,mic stand,Shure MV7,450,450,1600
+BO-S,B,metal stool,,360,360,650
+BO-MS,B,music stand,,450,350,1150
+ST-D,B,studio desk,"Yamaha HS pair, Scarlett 18i16, workstation",1900,850,740
+ST-C1,B,office chair,,600,600,1050
+ST-C2,B,office chair,,600,600,1050
+ST-K,B,keyboard,Roland Juno-DS,1050,320,950
+ST-SO,B,sofa,,1900,850,780
+ST-RK,B,equip cabinet,,550,450,1100
+ST-V,B,tripod camera,Canon EOS R7,600,600,1500
+ST-LG,B,softbox,,600,600,2000
+ST-RG,B,rug,,2400,2200,15
+KT-R,B,kitchen run,,3200,600,920
+KT-T,B,cafe table,,650,650,740
+GB-S,B,shower,,1550,940,2100
+GB-V,B,vanity,,750,460,850
+GB-W,B,wc,,380,700,800
+ME-F,B,mech unit,,700,700,1700
+ME-H,B,mech unit,,700,600,1300
+ME-W,B,water tank,,600,600,1600
+ME-P,B,mech panel,,800,120,1200
+O-T,S,outdoor table,,1800,900,740
+O-C0,S,outdoor chair,,500,520,800
+O-D0,S,outdoor chair,,500,520,800
+O-C1,S,outdoor chair,,500,520,800
+O-D1,S,outdoor chair,,500,520,800
+O-C2,S,outdoor chair,,500,520,800
+O-D2,S,outdoor chair,,500,520,800
+O-F,S,fire bowl,,950,950,400
+O-S1,S,outdoor sofa,,1900,800,720
+O-A1,S,outdoor arm,,750,780,720
+O-A2,S,outdoor arm,,750,780,720
+PL-1,S,play frame,,3200,1800,2300
+AT-01,B,acoustic panel,,1200,100,1300
+AT-02,B,acoustic panel,,1200,100,1300
+AT-03,B,acoustic panel,,1200,100,1300
+AT-04,B,acoustic panel,,1200,100,1300
+AT-05,B,diffuser,,3200,180,1300
+AT-06,B,bass trap,,320,320,2400
+AT-07,B,bass trap,,320,320,2400
+AT-08,B,bass trap,,320,320,2400
+AT-09,B,cloud,,2400,1800,100
+AT-10,B,acoustic panel,,1700,100,1500
+AT-11,B,acoustic panel,,2000,100,1500
+AT-12,B,acoustic panel,,800,100,1500
+AT-13,B,cloud,,1400,1200,100
+AT-14,B,slat panel,,5000,60,2000
+AT-15,B,slat panel,,900,60,2000
+CU-01,U,curtain,,550,120,2620
+CU-02,U,curtain,,550,120,2620
+CU-03,U,curtain,,450,120,2620
+CU-04,U,curtain,,400,120,2620
+CU-05,U,curtain,,450,120,2620
+CU-06,U,curtain,,400,120,2620
+CU-07,G,curtain,,550,120,2920
+CU-08,G,curtain,,550,120,2920
+CU-09,U,curtain,,500,120,2620
+CU-10,U,curtain,,500,120,2620

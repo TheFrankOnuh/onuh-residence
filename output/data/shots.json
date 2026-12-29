@@ -1,0 +1,518 @@
+{
+ "01-front-day": {
+  "title": "Front elevation, summer evening sun",
+  "c": [
+   11.6,
+   33.2,
+   1.75
+  ],
+  "t": [
+   6.3,
+   9,
+   3.3
+  ],
+  "when": [
+   6,
+   21,
+   19.2
+  ],
+  "mm": 27
+ },
+ "02-front-evening": {
+  "title": "Front exterior, dusk",
+  "c": [
+   11.6,
+   33.2,
+   1.75
+  ],
+  "t": [
+   6.3,
+   9,
+   3.3
+  ],
+  "when": "dusk",
+  "mm": 27
+ },
+ "03-rear-garden": {
+  "title": "Rear elevation and garden",
+  "c": [
+   10.2,
+   -12.2,
+   1.7
+  ],
+  "t": [
+   6.0,
+   1.5,
+   3.0
+  ],
+  "when": [
+   6,
+   21,
+   10.5
+  ],
+  "mm": 20
+ },
+ "04-aerial": {
+  "title": "Aerial from the south-east",
+  "c": [
+   25.5,
+   -19.5,
+   19
+  ],
+  "t": [
+   6.2,
+   3.5,
+   1.2
+  ],
+  "when": [
+   6,
+   21,
+   9.5
+  ],
+  "mm": 30
+ },
+ "05-foyer": {
+  "title": "Entrance foyer and stair",
+  "c": [
+   8.6,
+   10.45,
+   2.2
+  ],
+  "t": [
+   6.2,
+   6.4,
+   2.25
+  ],
+  "when": [
+   3,
+   21,
+   12.5
+  ],
+  "mm": 18
+ },
+ "06-living": {
+  "title": "Family living room",
+  "c": [
+   8.05,
+   4.95,
+   2.05
+  ],
+  "t": [
+   12.3,
+   1.6,
+   1.55
+  ],
+  "when": [
+   3,
+   21,
+   11
+  ],
+  "mm": 20
+ },
+ "07-kitchen-dining": {
+  "title": "Kitchen and dining",
+  "c": [
+   8.35,
+   5.15,
+   2.1
+  ],
+  "t": [
+   2.6,
+   2.3,
+   1.5
+  ],
+  "when": [
+   3,
+   21,
+   13
+  ],
+  "mm": 21
+ },
+ "08-study": {
+  "title": "Frank's study",
+  "c": [
+   12.35,
+   8.2,
+   2.15
+  ],
+  "t": [
+   10.9,
+   12.4,
+   1.75
+  ],
+  "when": [
+   3,
+   21,
+   11
+  ],
+  "mm": 19
+ },
+ "09-primary-bedroom": {
+  "title": "Primary bedroom, morning",
+  "c": [
+   8.35,
+   5.0,
+   5.45
+  ],
+  "t": [
+   12.4,
+   1.3,
+   4.85
+  ],
+  "when": [
+   3,
+   21,
+   8.6
+  ],
+  "mm": 19
+ },
+ "10-primary-ensuite": {
+  "title": "Primary ensuite",
+  "c": [
+   9.55,
+   7.95,
+   5.5
+  ],
+  "t": [
+   12.6,
+   9.9,
+   4.9
+  ],
+  "when": [
+   3,
+   21,
+   9
+  ],
+  "mm": 19
+ },
+ "11-chiziterem": {
+  "title": "Chiziterem's bedroom",
+  "c": [
+   4.95,
+   4.5,
+   5.45
+  ],
+  "t": [
+   6.0,
+   1.2,
+   4.75
+  ],
+  "when": [
+   3,
+   21,
+   11.5
+  ],
+  "mm": 19
+ },
+ "12-bedroom-3": {
+  "title": "Bedroom 3",
+  "c": [
+   0.75,
+   4.45,
+   5.45
+  ],
+  "t": [
+   3.1,
+   1.3,
+   4.8
+  ],
+  "when": [
+   3,
+   21,
+   14.5
+  ],
+  "mm": 19
+ },
+ "13-bedroom-4": {
+  "title": "Bedroom 4",
+  "c": [
+   0.75,
+   8.35,
+   5.45
+  ],
+  "t": [
+   2.9,
+   10.3,
+   4.85
+  ],
+  "when": [
+   6,
+   21,
+   18
+  ],
+  "mm": 18
+ },
+ "14-gallery": {
+  "title": "Staircase, gallery and lantern",
+  "c": [
+   8.8,
+   5.85,
+   5.65
+  ],
+  "t": [
+   4.9,
+   8.2,
+   5.35
+  ],
+  "when": [
+   3,
+   21,
+   12
+  ],
+  "mm": 16
+ },
+ "15-studio": {
+  "title": "Production studio",
+  "c": [
+   10.35,
+   11.75,
+   -0.92
+  ],
+  "t": [
+   11.35,
+   8.4,
+   -1.5
+  ],
+  "when": [
+   3,
+   21,
+   11
+  ],
+  "mm": 17
+ },
+ "16-vocal-booth": {
+  "title": "Vocal booth",
+  "c": [
+   11.0,
+   5.85,
+   -1.0
+  ],
+  "t": [
+   12.4,
+   7.9,
+   -1.3
+  ],
+  "when": [
+   3,
+   21,
+   11
+  ],
+  "mm": 18
+ },
+ "17-fellowship-hall": {
+  "title": "Fellowship hall",
+  "c": [
+   0.62,
+   5.2,
+   -0.85
+  ],
+  "t": [
+   6.6,
+   2.2,
+   -1.5
+  ],
+  "when": [
+   3,
+   21,
+   13
+  ],
+  "mm": 19
+ },
+ "18-prayer-room": {
+  "title": "Prayer and counselling room",
+  "c": [
+   9.25,
+   3.6,
+   -1.0
+  ],
+  "t": [
+   12.0,
+   1.0,
+   -1.5
+  ],
+  "when": [
+   3,
+   21,
+   11.5
+  ],
+  "mm": 19
+ },
+ "19-fellowship-entrance": {
+  "title": "Independent fellowship entrance",
+  "c": [
+   -1.55,
+   19.2,
+   1.65
+  ],
+  "t": [
+   -0.75,
+   12.6,
+   1.35
+  ],
+  "when": "dusk",
+  "mm": 28
+ },
+ "20-covered-patio": {
+  "title": "Covered patio",
+  "c": [
+   9.9,
+   -6.4,
+   1.75
+  ],
+  "t": [
+   6.3,
+   -0.8,
+   1.9
+  ],
+  "when": [
+   6,
+   21,
+   10.5
+  ],
+  "mm": 24
+ },
+ "21-living-morning": {
+  "title": "Living room, 21 December 9:40",
+  "c": [
+   8.05,
+   4.95,
+   2.05
+  ],
+  "t": [
+   12.3,
+   1.6,
+   1.55
+  ],
+  "when": [
+   12,
+   21,
+   9.7
+  ],
+  "mm": 20
+ },
+ "22-living-evening": {
+  "title": "Living room, evening",
+  "c": [
+   13.0,
+   0.8,
+   2.1
+  ],
+  "t": [
+   10.3,
+   5.2,
+   1.7
+  ],
+  "when": "dusk",
+  "mm": 20
+ },
+ "23-bedroom-sunrise": {
+  "title": "Primary bedroom, waking view reversed, 7:35",
+  "c": [
+   12.05,
+   5.05,
+   5.5
+  ],
+  "t": [
+   8.7,
+   1.6,
+   4.75
+  ],
+  "when": [
+   3,
+   21,
+   7.6
+  ],
+  "mm": 19
+ },
+ "24-kitchen-winter": {
+  "title": "Kitchen, 21 December 13:00",
+  "c": [
+   8.35,
+   5.15,
+   2.1
+  ],
+  "t": [
+   2.6,
+   2.3,
+   1.5
+  ],
+  "when": [
+   12,
+   21,
+   13.0
+  ],
+  "mm": 21
+ },
+ "25-study-afternoon": {
+  "title": "Study reading corner, afternoon",
+  "c": [
+   10.4,
+   12.6,
+   2.2
+  ],
+  "t": [
+   12.75,
+   8.8,
+   1.45
+  ],
+  "when": [
+   6,
+   21,
+   15.5
+  ],
+  "mm": 20
+ },
+ "26-front-winter": {
+  "title": "Front, winter",
+  "c": [
+   11.6,
+   33.2,
+   1.75
+  ],
+  "t": [
+   6.3,
+   9,
+   3.3
+  ],
+  "when": [
+   12,
+   21,
+   12.5
+  ],
+  "mm": 27
+ },
+ "27-rear-winter": {
+  "title": "Garden side, 21 December",
+  "c": [
+   10.2,
+   -12.2,
+   1.7
+  ],
+  "t": [
+   6.0,
+   1.5,
+   3.0
+  ],
+  "when": [
+   12,
+   21,
+   11.0
+  ],
+  "mm": 20
+ },
+ "28-rear-dusk": {
+  "title": "Garden side, dusk",
+  "c": [
+   10.2,
+   -12.2,
+   1.7
+  ],
+  "t": [
+   6.0,
+   1.5,
+   3.0
+  ],
+  "when": "dusk",
+  "mm": 20
+ }
+}

@@ -1,0 +1,33 @@
+﻿ID,Level,From,To,Width mm,Height mm,Type,Acoustic / fire note
+D-G01,G,Outside,Vestibule,1750,2550,entry,
+D-G02,G,Vestibule,Foyer & stair hall,1500,2450,glazed2,
+D-G03,G,Mudroom,Double garage,920,2100,fire,"rated, closer"
+D-G04,G,Outside,Double garage,4900,2400,garage,
+D-G05,G,"Living, dining & kitchen",Outside,2900,2800,slider,
+D-G06,G,Walk-in pantry,Family passage,800,2200,pocket,
+D-G07,G,Family passage,Mudroom,900,2200,leaf,
+O-G08,G,Family passage,Foyer & stair hall,1230,2500,cased opening,
+D-G09,G,Foyer & stair hall,Powder room,800,2200,leaf,
+D-G10,G,Foyer & stair hall,Frank's study,900,2400,leaf,acoustic seals
+D-G11,G,Foyer & stair hall,Coats,1450,2400,closet,
+D-G12,G,Frank's study,Study archive,850,2200,leaf,
+D-U01,U,Gallery,Bedroom 3,850,2200,leaf,
+D-U02,U,Gallery,Chiziterem's bedroom,850,2200,leaf,
+D-U03,U,Gallery,Primary bedroom,900,2200,leaf,
+D-U04,U,Primary bedroom,Dressing room,850,2200,pocket,
+D-U05,U,Dressing room,Primary ensuite,850,2200,pocket,
+D-U06,U,Gallery,Family bathroom,800,2200,pocket,
+D-U07,U,Gallery,Bedroom 4,800,2200,leaf,
+D-U08,U,Gallery,Laundry,800,2200,pocket,
+D-B01,B,Outside,Fellowship entrance stair,1000,2150,entry,
+D-B02,B,Fellowship entrance stair,Guest lobby & coats,1000,2150,fire,"rated, closer"
+D-B03,B,Guest lobby & coats,Fellowship hall,1500,2200,double,acoustic seals
+D-B04,B,Fellowship hall,Chair store,800,2100,pocket,
+D-B05,B,Guest lobby & coats,Mechanical,850,2100,leaf,
+D-B06,B,Guest lobby & coats,Guest bathroom,900,2100,pocket,
+D-B07,B,Lower passage,Private stair,900,2100,fire,acoustic seals
+D-B08,B,Lower passage,Prayer & counselling,900,2100,leaf,acoustic seals
+D-B09,B,Lower passage,Ministry equipment,850,2100,leaf,
+D-B10,B,Lower passage,Sound lock,950,2100,studio,acoustic seals
+D-B11,B,Sound lock,Production studio,950,2100,studio,acoustic seals
+D-B12,B,Sound lock,Vocal booth,900,2100,studio,acoustic seals

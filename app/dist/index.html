@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Onuh Residence</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="Interactive concept model of a family home in Winnipeg"><link rel="stylesheet" href="app.css"></head>
+<body data-mode="house">
+<header><h1>The Onuh Residence</h1><nav id="modes" aria-label="Views"><button data-m="house">House</button><button data-m="walk">Walk</button><button data-m="plans">Plans</button><button data-m="images">Images</button><button data-m="details">Details</button></nav><button id="toggle" aria-controls="panel"></button></header>
+<main>
+<div id="stage"><canvas id="c" aria-label="3D model of the house. Drag to turn, scroll to zoom."></canvas><div id="ov" aria-hidden="true"></div><div id="cmp" hidden><span>21 June</span><span>21 December</span></div><div id="compass" title="North"><i id="north"><svg viewBox="0 0 40 40" width="40" height="40"><path d="M20 5l6 22-6-4-6 4z" fill="currentColor"/></svg><b>N</b></i></div><div id="here"></div><div id="map"></div><div id="joy" aria-hidden="true"><i></i></div><p id="hint" role="status"></p></div>
+<div id="plans"><div id="ps" role="group" aria-label="Drawing"></div><div id="pw"><div id="sheet"></div></div><div id="pt"><div id="furn" class="seg"><button data-v="1">Furnished</button><button data-v="0">Dimensioned</button></div><div class="seg"><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button></div><p id="legend"></p><a href="files/Onuh-Residence-Drawing-Set.pdf" target="_blank" rel="noopener">Open the full drawing set (PDF)</a></div></div>
+<div id="images"><p class="intro">Rendered from the same model as the plans and the 3D view.</p><div id="gal"></div></div>
+<div id="details"><nav id="toc" aria-label="Sections"></nav><article id="doc"></article></div>
+<aside id="panel" aria-label="Controls"><div id="tabs" role="tablist"></div><div id="body"></div></aside>
+<div id="card" role="region" aria-label="Selection"></div>
+</main>
+<dialog id="lb"><img alt=""><p></p><button data-a="-1" aria-label="Previous">‹</button><button data-a="1" aria-label="Next">›</button><button data-a="x" aria-label="Close">×</button></dialog>
+<div id="load"><h2>The Onuh Residence</h2><p>Loading the model</p><b><i></i></b></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
