@@ -2,12 +2,12 @@
  [
   "PASS",
   "Exactly four bedrooms above ground",
-  "Primary bedroom, Chiziterem's bedroom, Bedroom 3, Bedroom 4"
+  "Frank & Glory's bedroom, Chiziterem's bedroom, Visitor room 1, Visitor room 2"
  ],
  [
   "PASS",
   "Exactly three full bathrooms (WC, basin, bath or shower)",
-  "Primary ensuite, Family bathroom, Guest bathroom"
+  "Frank & Glory's ensuite, Family bathroom, Guest bathroom"
  ],
  [
   "PASS",
@@ -112,12 +112,12 @@
  [
   "PASS",
   "Every bedroom has glazing of at least 10% of its floor area",
-  "Primary bedroom 54%, Chiziterem's bedroom 24%, Bedroom 3 38%, Bedroom 4 46%"
+  "Frank & Glory's bedroom 54%, Chiziterem's bedroom 24%, Visitor room 1 38%, Visitor room 2 46%"
  ],
  [
   "PASS",
-  "Living, dining, kitchen and study have at least 15%",
-  "open plan 49%, study 47%"
+  "Living, dining, kitchen and reading room have at least 15%",
+  "open plan 49%, reading room 47%"
  ],
  [
   "PASS",
@@ -157,7 +157,7 @@
  [
   "NOTE",
   "Direct sun hours on 21 December (open site / with neighbours)",
-  "Primary bedroom 3.0/2.8 h; Bedroom 3 7.5/7.5 h; Chiziterem's 7.5/7.5 h; Bedroom 4 2.7/0.7 h"
+  "Frank & Glory's 3.0/2.8 h; Visitor room 1 7.5/7.5 h; Chiziterem's 7.5/7.5 h; Visitor room 2 2.7/0.7 h"
  ],
  [
   "PASS",

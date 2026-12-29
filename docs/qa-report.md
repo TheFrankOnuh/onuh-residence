@@ -15,7 +15,7 @@
 | Windows inside their walls, every bedroom daylit | Passed | Smallest bedroom glass is 24% of floor area |
 | Guests can reach the ministry level without entering the home | Passed | Tested with the private stair door locked |
 | Studio kept apart from the hall | Passed as a layout | 2.9 m and two rated walls. Real isolation needs an acoustician |
-| Roof, floors and ceilings complete | Passed | Automatic check. It found and fixed one gap above the study |
+| Roof, floors and ceilings complete | Passed | Automatic check. It found and fixed one gap above the reading room |
 | Plans, elevations, sections, 3D and images agree | Passed | All come from one file |
 | IFC file | Passed | Reopened with no schema errors; wall volumes match the model |
 | CAD files | Passed | All 15 DXF files reopened with no errors |
@@ -32,10 +32,10 @@
 4. **No step-free way to the basement.** The guest stair leaves room for an inclined platform lift, which has not been checked with a supplier. There is no lift between floors.
 5. **Structure and soil are not designed.** The wide south openings, corner windows, roof lantern and foundation all need engineers. Snow can drift against the lantern and slide onto the low roofs.
 6. **Window wells about 1.75 m deep.** Escape, guards, covers, drainage and snow need detailing.
-7. **Glass area is generous.** It serves the daylight goal, and it will cost heat in January and may overheat the primary bedroom on summer mornings. An energy adviser should model it.
+7. **Glass area is generous.** It serves the daylight goal, and it will cost heat in January and may overheat Frank & Glory's bedroom on summer mornings. An energy adviser should model it.
 8. **Daylight figures are estimates.** They come from a hand formula, not a validated simulation.
 9. **Mechanical room is tight** at 5.9 m².
-10. **Bedroom 4 is the smallest** at 12.0 m², and gets under an hour of December sun if there is a two-storey house next door.
+10. **Visitor room 2 is the smallest bedroom** at 12.0 m², and gets under an hour of December sun if there is a two-storey house next door.
 11. **No window** in the powder room, guest bathroom, sound lock, booth or studio. The studio and booth are that way on purpose.
 12. **Nothing has been priced.** You gave no budget.
 13. **Pictures show an open, green setting** with invented trees and no neighbours. The app can show assumed neighbouring houses.

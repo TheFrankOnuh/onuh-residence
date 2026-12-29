@@ -8,11 +8,11 @@ W-G1,G,Kitchen garden window,3600,1700,1050,3,S,,6.3,5.4,2.1,6.3,2.1
 W-G2,G,Kitchen west,1700,1700,1050,2,W,,3.7,5.7,7.2,3.7,2.0
 W-G3,G,"Living, corner window south",4350,2720,80,3,S,,6.2,7.6,2.4,6.2,2.4
 W-G4,G,"Living, corner window east",2800,2720,80,2,E,,3.5,5.7,7.4,3.4,1.9
-W-G5,G,Study north light,3100,2000,700,3,N,,0,0,2.7,0,2.7
-W-G6,G,Study reading window,2000,2250,450,2,E,,3.5,5.3,7.2,1.1,1.0
+W-G5,G,Reading room north light,3100,2000,700,3,N,,0,0,2.7,0,2.7
+W-G6,G,Reading room side window,2000,2250,450,2,E,,3.5,5.3,7.2,1.1,1.0
 W-G7,G,Garage high strip,2800,700,2200,3,W,yes,2.3,3.0,4.3,0.1,4.1
-W-U1,U,Bedroom 3 south,2700,1900,550,2,S,,7.5,8.6,1.1,7.5,1.1
-W-U2,U,Bedroom 3 west,1800,1600,850,2,W,,3.1,3.7,4.7,3.1,1.3
+W-U1,U,Visitor room 1 south,2700,1900,550,2,S,,7.5,8.6,1.1,7.5,1.1
+W-U2,U,Visitor room 1 west,1800,1600,850,2,W,,3.1,3.7,4.7,3.1,1.3
 W-U3,U,Chiziterem's south,2600,1900,550,2,S,,7.5,8.5,1.0,7.5,1.0
 W-U4,U,"Primary, corner south",4350,2150,300,3,S,,7.5,8.6,1.5,7.5,1.5
 W-U5,U,"Primary, corner east (sunrise)",3400,2150,300,2,E,,3.0,4.1,5.0,2.8,0.8
@@ -21,8 +21,8 @@ W-U7,U,"Ensuite, above bath",1800,1600,850,2,E,yes,2.6,3.7,4.7,0.4,0.6
 W-U8,U,Ensuite high,1400,850,1600,1,N,yes,0,0,3.2,0,3.0
 W-U9,U,Laundry,1400,1300,1150,1,N,,0,0,3.5,0,3.5
 W-U10,U,Stair landing tall window,1800,2150,400,2,N,,0,0,3.7,0,3.7
-W-U11,U,Bedroom 4 north,2400,1700,750,2,N,,0,0,4.0,0,3.6
-W-U12,U,Bedroom 4 west,1500,1600,850,1,W,,2.7,3.7,4.7,0.7,1.4
+W-U11,U,Visitor room 2 north,2400,1700,750,2,N,,0,0,4.0,0,3.6
+W-U12,U,Visitor room 2 west,1500,1600,850,1,W,,2.7,3.7,4.7,0.7,1.4
 W-U13,U,Family bathroom,1000,1100,1350,1,W,yes,2.5,3.3,4.2,1.2,1.0
 W-B6,B,Acoustic observation window,1900,1100,950,1,interior,,,,,,
 W-L1,R,Lantern south,4080,610,2030,5,S,,6.4,3.4,0.0,6.4,0.0

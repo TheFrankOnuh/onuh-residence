@@ -17,7 +17,7 @@ Rooms wrapped around a south court. Best daylight and privacy. On a 60 ft lot it
 
 **Option 3. The Lantern (chosen)**
 
-A compact two-storey block with garden rooms on the south, one low front wing holding garage, porch and study, and a glazed roof lantern above the stair. The compact form keeps heat, the lantern solves the dark middle, and the low wing hides the garage in one long horizontal line.
+A compact two-storey block with garden rooms on the south, one low front wing holding garage, porch and reading room, and a glazed roof lantern above the stair. The compact form keeps heat, the lantern solves the dark middle, and the low wing hides the garage in one long horizontal line.
 
 
 **Identity**
@@ -34,7 +34,7 @@ The model measures 4,584 sq ft finished, within your 4,200 to 4,600 range. It co
 
 **Orientation**
 
-The street is assumed to lie north and the garden south. This lets the family rooms face the sun and the study take even north light. If the real lot faces another way, set NORTH_ROTATION in the source model and rebuild; the plan can also be mirrored.
+The street is assumed to lie north and the garden south. This lets the family rooms face the sun and the reading room take even north light. If the real lot faces another way, set NORTH_ROTATION in the source model and rebuild; the plan can also be mirrored.
 
 
 **Two separate arrivals**
@@ -67,16 +67,16 @@ The east and west side yards are narrow. A two-storey neighbour would cut daylig
 
 - Kitchen, dining and living run along the full south side. The covered patio is placed at the dining room only, so its roof does not shade the living room.
 - Groceries move from garage to mudroom to pantry and kitchen without crossing the foyer.
-- The study is entered beside the front door. Visitors for academic or executive work need not enter the family rooms.
-- The powder room and archive separate the study from the living room.
+- The family reading room is entered beside the front door. It is for the whole family, and a visitor can use it without passing through the living areas.
+- The powder room and family archive separate the reading room from the living room.
 - The guest stair wing on the west is not connected to this floor.
 
 ### Upper floor
 
-- Four bedrooms. The primary bedroom is at the south-east corner, so it receives the first sun. The bed faces the sunrise window.
+- Four bedrooms. Frank & Glory's bedroom is at the south-east corner, so it receives the first sun. The bed faces the sunrise window.
 - The roof lantern lights the gallery and the stair, and light carries down to the foyer.
 - Bathrooms on this floor have privacy glass. The laundry has a north window.
-- Bedroom 4 is the smallest at 12.0 m² and suits a guest, a nursery or a second study.
+- Two bedrooms are visitor rooms. Visitor room 2 is the smaller at 12.0 m² and could later be a nursery or an office.
 
 ### Basement ministry level
 
@@ -84,14 +84,14 @@ The east and west side yards are narrow. A two-storey neighbour would cut daylig
 - Door B07 at the foot of the family stair is the only link to the house. It is shown lockable, sealed and self-closing.
 - Brown walls belong to the studio: separate inner framing that must not touch the outer structure.
 - The hall is shown with 24 chairs. 28 fit with a short fifth row at the back. The legal limit may be lower and must be set by the authority having jurisdiction.
-- The studio sits under the study, the quietest room upstairs, and 2.9 m from the hall.
+- The studio sits under the reading room, the quietest room upstairs, and 2.9 m from the hall.
 
 ### Roof
 
 - The main roof is one hipped form at 3:12 with 900 mm eaves, finished in charcoal standing-seam metal.
 - The south slope is free of vents in the concept, so it can take solar panels later. Provide conduit to the mechanical room.
 - The lantern straddles the ridge. The curb is low on the south side (about 0.2 m above the ridge). Snow drifting, ice and waterproofing there need an engineer and an envelope specialist.
-- Low roofs over the garage, porch, study and guest stair will collect snow sliding from the main roof. Design them for sliding and drift loads.
+- Low roofs over the garage, porch, reading room and guest stair will collect snow sliding from the main roof. Design them for sliding and drift loads.
 - South sunshades: cedar blades on a metal frame, 1.0 m deep, above the living and kitchen windows.
 
 ## 4. Areas
@@ -116,17 +116,17 @@ Measured to the inside of outer walls, including interior walls and the guest st
 | Walk-in pantry | Ground | 1.90 × 2.36 | 6'-3" × 7'-9" | 4.5 | 48 | 3.00 | tile |
 | Mudroom | Ground | 3.70 × 2.65 | 12'-2" × 8'-8" | 9.8 | 106 | 3.00 | tile |
 | Powder room | Ground | 1.60 × 2.21 | 5'-3" × 7'-3" | 3.5 | 38 | 3.00 | tile |
-| Study archive | Ground | 2.50 × 2.21 | 8'-2" × 7'-3" | 5.5 | 59 | 3.00 | oak |
+| Family archive | Ground | 2.50 × 2.21 | 8'-2" × 7'-3" | 5.5 | 59 | 3.00 | oak |
 | Coats | Ground | 0.60 × 1.55 | 2'-0" × 5'-1" | 0.9 | 10 | 3.00 | oak |
-| Frank's study | Ground | 4.25 × 5.00 | 13'-11" × 16'-5" | 19.9 | 214 | 3.00 | oak |
+| Family reading room | Ground | 4.25 × 5.00 | 13'-11" × 16'-5" | 19.9 | 214 | 3.00 | oak |
 | Double garage | Ground | 6.10 × 6.50 | 20'-0" × 21'-4" | 39.6 | 427 | 3.50 | concrete |
 | Gallery | Upper | 5.95 × 3.21 | 19'-6" × 10'-6" | 12.3 | 132 | 2.70 | oak |
-| Primary bedroom | Upper | 5.50 × 5.00 | 18'-1" × 16'-5" | 27.5 | 296 | 2.70 | oak |
+| Frank & Glory's bedroom | Upper | 5.50 × 5.00 | 18'-1" × 16'-5" | 27.5 | 296 | 2.70 | oak |
 | Dressing room | Upper | 4.25 × 2.01 | 13'-11" × 6'-7" | 8.5 | 92 | 2.70 | oak |
-| Primary ensuite | Upper | 4.25 × 3.10 | 13'-11" × 10'-2" | 13.2 | 142 | 2.70 | tile |
+| Frank & Glory's ensuite | Upper | 4.25 × 3.10 | 13'-11" × 10'-2" | 13.2 | 142 | 2.70 | tile |
 | Chiziterem's bedroom | Upper | 3.55 × 5.00 | 11'-8" × 16'-5" | 17.8 | 191 | 2.70 | oak |
-| Bedroom 3 | Upper | 3.65 × 5.00 | 12'-0" × 16'-5" | 18.2 | 196 | 2.70 | oak |
-| Bedroom 4 | Upper | 3.70 × 3.25 | 12'-2" × 10'-8" | 12.0 | 129 | 2.70 | oak |
+| Visitor room 1 | Upper | 3.65 × 5.00 | 12'-0" × 16'-5" | 18.2 | 196 | 2.70 | oak |
+| Visitor room 2 | Upper | 3.70 × 3.25 | 12'-2" × 10'-8" | 12.0 | 129 | 2.70 | oak |
 | Family bathroom | Upper | 2.50 × 1.86 | 8'-2" × 6'-1" | 4.7 | 50 | 2.70 | tile |
 | Laundry | Upper | 2.30 × 1.90 | 7'-7" × 6'-3" | 4.4 | 47 | 2.70 | tile |
 | Fellowship entrance stair | Basement | 1.40 × 6.30 | 4'-7" × 20'-8" | 8.8 | 95 | 2.70 | tile |
@@ -157,11 +157,11 @@ Measured to the inside of outer walls, including interior walls and the guest st
 | W-G2 | window | Ground | 1700 | 1700 | 1050 | Kitchen west |
 | W-G3 | window | Ground | 4350 | 2720 | 80 | Living, corner window south |
 | W-G4 | window | Ground | 2800 | 2720 | 80 | Living, corner window east |
-| W-G5 | window | Ground | 3100 | 2000 | 700 | Study north light |
-| W-G6 | window | Ground | 2000 | 2250 | 450 | Study reading window |
+| W-G5 | window | Ground | 3100 | 2000 | 700 | Reading room north light |
+| W-G6 | window | Ground | 2000 | 2250 | 450 | Reading room side window |
 | W-G7 | window | Ground | 2800 | 700 | 2200 | Garage high strip |
-| W-U1 | window | Upper | 2700 | 1900 | 550 | Bedroom 3 south |
-| W-U2 | window | Upper | 1800 | 1600 | 850 | Bedroom 3 west |
+| W-U1 | window | Upper | 2700 | 1900 | 550 | Visitor room 1 south |
+| W-U2 | window | Upper | 1800 | 1600 | 850 | Visitor room 1 west |
 | W-U3 | window | Upper | 2600 | 1900 | 550 | Chiziterem's south |
 | W-U4 | window | Upper | 4350 | 2150 | 300 | Primary, corner south |
 | W-U5 | window | Upper | 3400 | 2150 | 300 | Primary, corner east (sunrise) |
@@ -170,8 +170,8 @@ Measured to the inside of outer walls, including interior walls and the guest st
 | W-U8 | window | Upper | 1400 | 850 | 1600 | Ensuite high |
 | W-U9 | window | Upper | 1400 | 1300 | 1150 | Laundry |
 | W-U10 | window | Upper | 1800 | 2150 | 400 | Stair landing tall window |
-| W-U11 | window | Upper | 2400 | 1700 | 750 | Bedroom 4 north |
-| W-U12 | window | Upper | 1500 | 1600 | 850 | Bedroom 4 west |
+| W-U11 | window | Upper | 2400 | 1700 | 750 | Visitor room 2 north |
+| W-U12 | window | Upper | 1500 | 1600 | 850 | Visitor room 2 west |
 | W-U13 | window | Upper | 1000 | 1100 | 1350 | Family bathroom |
 | D-G01 | entry | Ground | 1750 | 2550 |  | EXT / G-VEST |
 | D-G02 | glazed2 | Ground | 1500 | 2450 |  | G-VEST / G-HALL |
@@ -218,7 +218,7 @@ In winter the noon sun is only 17° high, so it reaches deep into the south room
 
 ADF is an estimated average daylight factor. 2% and above generally feels daylit; 5% feels bright. This is a simplified hand formula with a crude obstruction test, not a validated simulation. A daylight consultant should confirm it.
 
-East and west glass gets low sun that overhangs cannot block. Use low solar-gain glass and interior blinds there, chiefly at the primary bedroom.
+East and west glass gets low sun that overhangs cannot block. Use low solar-gain glass and interior blinds there, chiefly at Frank & Glory's bedroom.
 
 | Window | Faces | 21 Dec h | 21 Mar h | 21 Jun h | 21 Dec h with neighbours |
 |---|---|---|---|---|---|
@@ -259,15 +259,15 @@ East and west glass gets low sun that overhangs cannot block. Use low solar-gain
 | Prayer & counselling | 6.3 | 3.0% | 2.3% |
 | Fellowship entrance stair | 3.6 | 3.7% | 0.3% |
 | Living, dining & kitchen | 32.7 | 5.8% | 3.9% |
-| Frank's study | 9.3 | 5.2% | 3.1% |
+| Family reading room | 9.3 | 5.2% | 3.1% |
 | Double garage | 1.5 | 0.3% | 0.3% |
-| Bedroom 3 | 6.9 | 3.4% | 2.6% |
+| Visitor room 1 | 6.9 | 3.4% | 2.6% |
 | Chiziterem's bedroom | 4.3 | 2.2% | 2.2% |
-| Primary bedroom | 14.9 | 5.7% | 3.7% |
+| Frank & Glory's bedroom | 14.9 | 5.7% | 3.7% |
 | Dressing room | 0.9 | 0.7% | 0.1% |
-| Primary ensuite | 3.3 | 1.9% | 0.7% |
+| Frank & Glory's ensuite | 3.3 | 1.9% | 0.7% |
 | Laundry | 1.5 | 1.7% | 1.7% |
-| Bedroom 4 | 5.5 | 3.6% | 2.7% |
+| Visitor room 2 | 5.5 | 3.6% | 2.7% |
 | Family bathroom | 0.9 | 0.9% | 0.3% |
 
 ## 8. Materials
@@ -300,12 +300,12 @@ Engineered oak, 200 mm boards. Porcelain tile 600 x 600 mm at entries and wet ro
 
 **Kitchen and joinery**
 
-Warm grey painted fronts, oak island, quartz tops. Walnut in the study.
+Warm grey painted fronts, oak island, quartz tops. Walnut in the reading room.
 
 
 **Lower-cost alternatives**
 
-1. Replace limestone with the same brick. 2. Glaze the lantern on the south side only. 3. Swap corner glazing for two separate windows. 4. Leave prayer-room joinery and study bookcases for a second phase. 5. Delete the basement under the study and move the studio into a smaller plan (loses about 100 sq ft).
+1. Replace limestone with the same brick. 2. Glaze the lantern on the south side only. 3. Swap corner glazing for two separate windows. 4. Leave prayer-room joinery and reading room bookcases for a second phase. 5. Delete the basement under the reading room and move the studio into a smaller plan (loses about 100 sq ft).
 
 ## 9. Building science
 
@@ -402,9 +402,9 @@ Wall camera point at the back of the hall, tripod position in the studio, condui
 
 ## 12. Room for change
 
-- Bedroom 4 can be a second office, a nursery or a guest room. The app shows two layouts.
+- Visitor room 2 can later be an office or a nursery. The app shows two layouts.
 - The basement has its own door, bathroom and kitchenette. A separate suite would need its own approval, a second look at exits and fire separation.
-- The archive beside the study could hold a small lift, but no lift shaft is stacked in this design. If step-free living matters, tell the architect now.
+- The family archive beside the reading room could hold a small lift, but no lift shaft is stacked in this design. If step-free living matters, tell the architect now.
 - The guest stair is wide enough to plan for an inclined platform lift, subject to the supplier's measurements.
 
 ## 13. Assumptions to confirm
@@ -488,8 +488,8 @@ These test the model against itself and the brief. They do not test zoning or th
 
 | Result | Check | Detail |
 |---|---|---|
-| PASS | Exactly four bedrooms above ground | Primary bedroom, Chiziterem's bedroom, Bedroom 3, Bedroom 4 |
-| PASS | Exactly three full bathrooms (WC, basin, bath or shower) | Primary ensuite, Family bathroom, Guest bathroom |
+| PASS | Exactly four bedrooms above ground | Frank & Glory's bedroom, Chiziterem's bedroom, Visitor room 1, Visitor room 2 |
+| PASS | Exactly three full bathrooms (WC, basin, bath or shower) | Frank & Glory's ensuite, Family bathroom, Guest bathroom |
 | PASS | Every room in the brief is modelled | 28 required rooms |
 | PASS | No wall stands inside a room |  |
 | PASS | Walls do not overlap one another |  |
@@ -510,8 +510,8 @@ These test the model against itself and the brief. They do not test zoning or th
 | PASS | Stair risers 125-200 mm and goings 255-355 mm (NBC 9.8 private-stair range, to be confirmed) | ST-U1 10x179/280, ST-U2 9x179/280, ST-B1 10x182/280, ST-B2 7x182/280, ST-F1 14x179/280 |
 | PASS | Stairs land on the intended floors | basement -2.50, grade 0.00, ground +0.60, upper +4.00 |
 | PASS | Headroom over every flight at least 2.05 m | 2.60 / 2.70 / 3.08 m |
-| PASS | Every bedroom has glazing of at least 10% of its floor area | Primary bedroom 54%, Chiziterem's bedroom 24%, Bedroom 3 38%, Bedroom 4 46% |
-| PASS | Living, dining, kitchen and study have at least 15% | open plan 49%, study 47% |
+| PASS | Every bedroom has glazing of at least 10% of its floor area | Frank & Glory's bedroom 54%, Chiziterem's bedroom 24%, Visitor room 1 38%, Visitor room 2 46% |
+| PASS | Living, dining, kitchen and reading room have at least 15% | open plan 49%, reading room 47% |
 | PASS | Fellowship hall and prayer room have daylight | hall 24%, prayer 41% of floor area |
 | NOTE | Occupied rooms without a window | Powder room, Sound lock, Vocal booth, Production studio, Guest bathroom |
 | PASS | Studio and hall separated by distance and at least two rated walls | control room 2.9 m, booth 3.3 m from hall; line of sight crosses B-01, B-07 |
@@ -519,7 +519,7 @@ These test the model against itself and the brief. They do not test zoning or th
 | PASS | Finished area within 4,200-4,600 sq ft | 425.9 m2 = 4,584 sq ft |
 | NOTE | Setbacks meet the assumed values | front 6.10 m, rear 12.48 m, west 1.22 m (guest wing) , east 1.57 m; zoning table NOT verified |
 | PASS | Site coverage | 36.8% including covered patio (assumed limit 45%, unverified) |
-| NOTE | Direct sun hours on 21 December (open site / with neighbours) | Primary bedroom 3.0/2.8 h; Bedroom 3 7.5/7.5 h; Chiziterem's 7.5/7.5 h; Bedroom 4 2.7/0.7 h |
+| NOTE | Direct sun hours on 21 December (open site / with neighbours) | Frank & Glory's 3.0/2.8 h; Visitor room 1 7.5/7.5 h; Chiziterem's 7.5/7.5 h; Visitor room 2 2.7/0.7 h |
 | PASS | Every room has a complete floor and ceiling |  |
 
 The IFC file is IFC4. It was reopened after export and holds 68 walls, 31 doors, 30 windows and 34 named spaces. Full results are in `output/data/ifc_check.json`.

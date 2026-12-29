@@ -128,8 +128,8 @@
   ],
   "mm": 21
  },
- "08-study": {
-  "title": "Frank's study",
+ "08-reading-room": {
+  "title": "Family reading room",
   "c": [
    12.35,
    8.2,
@@ -148,7 +148,7 @@
   "mm": 19
  },
  "09-primary-bedroom": {
-  "title": "Primary bedroom, morning",
+  "title": "Frank & Glory's bedroom, morning",
   "c": [
    8.35,
    5.0,
@@ -167,7 +167,7 @@
   "mm": 19
  },
  "10-primary-ensuite": {
-  "title": "Primary ensuite",
+  "title": "Frank & Glory's ensuite",
   "c": [
    9.55,
    7.95,
@@ -204,8 +204,8 @@
   ],
   "mm": 19
  },
- "12-bedroom-3": {
-  "title": "Bedroom 3",
+ "12-visitor-room-1": {
+  "title": "Visitor room 1",
   "c": [
    0.75,
    4.45,
@@ -223,8 +223,8 @@
   ],
   "mm": 19
  },
- "13-bedroom-4": {
-  "title": "Bedroom 4",
+ "13-visitor-room-2": {
+  "title": "Visitor room 2",
   "c": [
    0.75,
    8.35,
@@ -406,7 +406,7 @@
   "mm": 20
  },
  "23-bedroom-sunrise": {
-  "title": "Primary bedroom, waking view reversed, 7:35",
+  "title": "Frank & Glory's bedroom, waking view reversed, 7:35",
   "c": [
    12.05,
    5.05,
@@ -443,8 +443,8 @@
   ],
   "mm": 21
  },
- "25-study-afternoon": {
-  "title": "Study reading corner, afternoon",
+ "25-reading-room-afternoon": {
+  "title": "Family reading room, afternoon",
   "c": [
    10.4,
    12.6,

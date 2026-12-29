@@ -31,9 +31,9 @@ w('''## 11. Construction considerations
 
 ## 12. Room for change
 
-- Bedroom 4 can be a second office, a nursery or a guest room. The app shows two layouts.
+- Visitor room 2 can later be an office or a nursery. The app shows two layouts.
 - The basement has its own door, bathroom and kitchenette. A separate suite would need its own approval, a second look at exits and fire separation.
-- The archive beside the study could hold a small lift, but no lift shaft is stacked in this design. If step-free living matters, tell the architect now.
+- The family archive beside the reading room could hold a small lift, but no lift shaft is stacked in this design. If step-free living matters, tell the architect now.
 - The guest stair is wide enough to plan for an inclined platform lift, subject to the supplier's measurements.
 ''')
 w('## 13. Assumptions to confirm\n'); [w(t + '\n') for t in T.ASSUME]; w('## 14. Questions for the City and the professionals\n'); text(T.QUESTIONS)

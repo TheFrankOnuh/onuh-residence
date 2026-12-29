@@ -221,7 +221,7 @@ for o in R.OPENINGS:
             if r['level'] == o['level'] and r['P'].distance(sbox(*o['rect'])) < .02 and r['P'].buffer(.05).intersection(sbox(*o['rect'])).length > .3: wroom.setdefault(r['id'], []).append(o)
 gl = {k: sum(sun_glass(o) for o in v) for k, v in wroom.items()}
 ck('Every bedroom has glazing of at least 10% of its floor area', all(gl.get(r['id'], 0) / r['area'] >= .10 for r in beds), ', '.join(f"{r['name']} {gl.get(r['id'],0)/r['area']*100:.0f}%" for r in beds))
-ck('Living, dining, kitchen and study have at least 15%', all(gl[i] / rooms[i]['area'] >= .15 for i in ('G-LDK', 'G-OFF')), f"open plan {gl['G-LDK']/rooms['G-LDK']['area']*100:.0f}%, study {gl['G-OFF']/rooms['G-OFF']['area']*100:.0f}%")
+ck('Living, dining, kitchen and reading room have at least 15%', all(gl[i] / rooms[i]['area'] >= .15 for i in ('G-LDK', 'G-OFF')), f"open plan {gl['G-LDK']/rooms['G-LDK']['area']*100:.0f}%, reading room {gl['G-OFF']/rooms['G-OFF']['area']*100:.0f}%")
 ck('Fellowship hall and prayer room have daylight', gl.get('B-HALL', 0) > 0 and gl.get('B-PRAY', 0) > 0, f"hall {gl['B-HALL']/rooms['B-HALL']['area']*100:.0f}%, prayer {gl['B-PRAY']/rooms['B-PRAY']['area']*100:.0f}% of floor area")
 no = [r['name'] for r in R.ROOMS if r['id'] not in gl and r['use'] in ('living', 'bed', 'bath', 'studio')]
 ck('Occupied rooms without a window', not no, ', '.join(no), 'NOTE')
@@ -299,7 +299,7 @@ ADF = {}
 for rid, os_ in wroom.items():
     r = rooms[rid]; P = r['P']; At = 2 * P.area + P.length * r['h']
     ADF[rid] = {nb: round(sum(.62 * sun_glass(o) * DL[o['id']]['theta_' + nb] for o in os_) / (At * (1 - .5 ** 2)), 1) for nb in ('open', 'neigh')}
-bs = [('Primary bedroom', 'W-U5'), ('Bedroom 3', 'W-U1'), ("Chiziterem's", 'W-U3'), ('Bedroom 4', 'W-U12')]
+bs = [("Frank & Glory's", 'W-U5'), ('Visitor room 1', 'W-U1'), ("Chiziterem's", 'W-U3'), ('Visitor room 2', 'W-U12')]
 ck('Direct sun hours on 21 December (open site / with neighbours)', True, '; '.join(f"{n} {DL[i]['dec21_open']}/{DL[i]['dec21_neigh']} h" for n, i in bs), 'NOTE')
 
 # recessed lights

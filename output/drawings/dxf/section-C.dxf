@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461403.8242245372
+2461404.5839351853
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461403.8242245372
+2461404.5839351853
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{36660455-981A-4872-8140-7B2A5D20D77A}
+{BDCA478D-9B4E-42EC-BD1C-82930519E550}
   9
 $VERSIONGUID
   2
-{B91A9B2C-C84A-4471-9208-2A257048692A}
+{845E4D0C-E257-44B6-8AE8-CA4B585B8ABB}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -20759,7 +20759,7 @@ AcDbText
  40
 127.5
   1
-Study archive
+Family archive
  72
 1
  11
@@ -20823,7 +20823,7 @@ AcDbText
  40
 127.5
   1
-Frank's study
+Family reading room
  72
 1
  11
@@ -20887,7 +20887,7 @@ AcDbText
  40
 127.5
   1
-Primary bedroom
+Frank & Glory's bedroom
  72
 1
  11
@@ -21015,7 +21015,7 @@ AcDbText
  40
 127.5
   1
-Primary ensuite
+Frank & Glory's ensuite
  72
 1
  11
@@ -22809,7 +22809,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T01:46:53.080366+00:00
+1.4.5 @ 2026-12-29T20:00:52.017511+00:00
   0
 VISUALSTYLE
   5
@@ -29371,7 +29371,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T01:46:53.094313+00:00
+1.4.5 @ 2026-12-29T20:00:52.030987+00:00
   0
 ENDSEC
   0
