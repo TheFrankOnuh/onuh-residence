@@ -16,13 +16,15 @@
 <text x="1048.0" y="750.0" font-size="13.2" fill="#7b7f84" text-anchor="middle">below</text>
 <path d="M800.0,955.0 L1240.0,955.0 L1240.0,720.0 L800.0,720.0 L800.0,955.0" fill="none" stroke="#8a5a34" stroke-width="1.35" stroke-dasharray="8 4"/>
 <text x="1232.0" y="737.0" font-size="14.2" fill="#8a5a34" text-anchor="end">roof lantern over</text>
+<path d="M1435.0,1440.0 L1435.0,1130.0 L1195.0,1130.0 L1195.0,1440.0 L1435.0,1440.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
+<path d="M955.0,1305.0 L955.0,1105.0 L795.0,1105.0 L795.0,1305.0 L955.0,1305.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
+<path d="M690.0,1400.0 L690.0,1140.0 L470.0,1140.0 L470.0,1400.0 L690.0,1400.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1354.5,1188.5 L1139.5,1188.5 L1139.5,1381.5 L1354.5,1381.5 L1354.5,1188.5Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1194.5,1373.5 L1194.5,1293.0 L1154.5,1293.0 L1154.5,1373.5 L1194.5,1373.5Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M1194.5,1277.0 L1194.5,1196.5 L1154.5,1196.5 L1154.5,1277.0 L1194.5,1277.0Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M1211.5,1381.5 L1211.5,1188.5" fill="none" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M1177.0,1390.0 L1135.0,1390.0 L1135.0,1440.0 L1177.0,1440.0 L1177.0,1390.0Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1177.0,1130.0 L1135.0,1130.0 L1135.0,1180.0 L1177.0,1180.0 L1177.0,1130.0Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
-<path d="M1435.0,1440.0 L1435.0,1130.0 L1195.0,1130.0 L1195.0,1440.0 L1435.0,1440.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1403.0,1220.0 L1361.0,1220.0 L1361.0,1350.0 L1403.0,1350.0 L1403.0,1220.0Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1579.9,1423.8 L1649.1,1383.8 L1610.1,1316.2 L1540.9,1356.2 L1579.9,1423.8Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M1545.9,1364.9 L1574.9,1415.1 L1631.2,1382.6 L1602.2,1332.4 L1545.9,1364.9Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
@@ -137,7 +139,6 @@
 <path d="M821.0,1402.5 L869.0,1402.5 L869.0,1357.5 L821.0,1357.5 L821.0,1402.5Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M862.0,1357.5 L862.0,1402.5" fill="none" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M795.0,1145.0 L761.0,1145.0 L761.0,1285.0 L795.0,1285.0 L795.0,1145.0Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
-<path d="M955.0,1305.0 L955.0,1105.0 L795.0,1105.0 L795.0,1305.0 L955.0,1305.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M528.5,1346.5 L743.5,1346.5 L743.5,1193.5 L528.5,1193.5 L528.5,1346.5Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M688.5,1201.5 L688.5,1262.0 L728.5,1262.0 L728.5,1201.5 L688.5,1201.5Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M688.5,1278.0 L688.5,1338.5 L728.5,1338.5 L728.5,1278.0 L688.5,1278.0Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
@@ -168,7 +169,6 @@
 <path d="M619.0,1030.0 L622.0,994.0" fill="none" stroke="#8d7f6d" stroke-width="0.45"/>
 <path d="M438.7,1362.0 L385.0,1415.7 L437.3,1468.0 L491.0,1414.3 L438.7,1362.0Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M484.0,1407.2 L445.8,1369.0 L402.6,1412.2 L440.8,1450.4 L484.0,1407.2Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
-<path d="M690.0,1400.0 L690.0,1140.0 L470.0,1140.0 L470.0,1400.0 L690.0,1400.0Z" fill="#e9dfcd" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M533.5,624.5 L748.5,624.5 L748.5,471.5 L533.5,471.5 L533.5,624.5Z" fill="#fffdf8" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.98"/>
 <path d="M693.5,479.5 L693.5,540.0 L733.5,540.0 L733.5,479.5 L693.5,479.5Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>
 <path d="M693.5,556.0 L693.5,616.5 L733.5,616.5 L733.5,556.0 L693.5,556.0Z" fill="none" fill-rule="evenodd" stroke="#8d7f6d" stroke-width="0.67"/>

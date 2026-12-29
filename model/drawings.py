@@ -71,7 +71,7 @@ def fp(f): return affinity.translate(affinity.rotate(sbox(-f['w'] / 2, -f['d'] /
 def loc(f, pts): a = math.radians(f['rot']); return [(f['x'] + x * math.cos(a) - y * math.sin(a), f['y'] + x * math.sin(a) + y * math.cos(a)) for x, y in pts]
 def furniture(d, lv, col, sb=False):
     ln, fl = ('#8d7f6d', '#fffdf8') if col else (GR, None); L = 'A-FURN'
-    for f in H['furniture']:
+    for f in sorted(H['furniture'], key=lambda f: f['kind'] not in ('rug', 'platform')):  # rugs first, so nothing hides under them
         if f['level'] != lv or f.get('hide') or f['kind'] in ('tv', 'mirror', 'art', 'cloud', 'pendant_row', 'pendant_linear', 'fireplace', 'camera_mount', 'curtain', 'acoustic_panel', 'slat_panel', 'media_low', 'mech_panel', 'ev_charger') and not (f['kind'] == 'acoustic_panel' and not col): continue
         w, dd, k = f['w'], f['d'], f['kind']; q = lambda *r: Polygon(loc(f, [(r[0], r[1]), (r[2], r[1]), (r[2], r[3]), (r[0], r[3])])); ci = lambda x, y, r: Polygon(loc(f, [(x + r * math.cos(i * .3927), y + r * math.sin(i * .3927)) for i in range(16)]))
         ff = {'rug': '#e9dfcd', 'platform': '#e2cda9', 'plant': '#cfdcc0'}.get(k, fl) if col else None
